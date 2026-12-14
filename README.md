@@ -1,6 +1,6 @@
 # Hi there, I'm Tomer Borin
 
-Computer Science student at **Bar-Ilan University** and a hands-on software developer focused on building systems from the ground up — spanning custom network protocols, real-time full-stack applications, and 3D game development.
+Computer Science student at **Bar-Ilan University** and a hands-on software developer focused on building systems from the ground up - building custom network protocols, real-time full-stack applications, and 3D game development (as a hobby, in the Unity game engine).
 
 ---
 
