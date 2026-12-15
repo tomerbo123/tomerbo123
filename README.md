@@ -26,7 +26,7 @@ Computer Science student at **Bar-Ilan University** and a software developer foc
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[LinkNest](https://github.com/tomerbo123/LinkNest)** | Discord-inspired desktop messaging & voice/video app featuring a custom encrypted protocol (`LNP`), hybrid RSA/AES-GCM security, TCP control channels, and UDP media streaming. | `Java`, `JavaFX`, `Python`, `SQLite`, `Sockets` |
-| **[Automated Repo Analyzer](https://github.com/RepositoryAnalyzer)** | CLI utility for inspecting repository structure, code metrics, and project health. | `Python`, `Click` |
+| **[Automated Repo Analyzer](https://github.com/tomerbo123/RepositoryAnalyzer)** | CLI utility for inspecting repository structure, code metrics, and project health. | `Python`, `Click` |
 
 ---
 
