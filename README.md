@@ -1,10 +1,10 @@
-# Hi there, I'm Tomer Borin
+# I'm Tomer Borin
 
 Computer Science student at **Bar-Ilan University** and a software developer focused on building systems from the ground up - building custom network protocols, real-time full-stack applications, and 3D game development (as a hobby, in the Unity game engine).
 
 ---
 
-### Tech Stack
+### Technicals
 
 **Languages**
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -33,7 +33,7 @@ Computer Science student at **Bar-Ilan University** and a software developer foc
 ### Currently Working On
 * Expanding **LinkNest** with minimized in-call navigation, live group state sync, and desktop screen sharing.
 * Deepening knowledge in operating systems, computer architecture, and algorithms.
-* Making a "find an empty room" project website for the university (using web scraping of the universities course catalog website).
+* Making a "find an empty room" project website for the university.
 * Succeeding in the university
 
 ---
