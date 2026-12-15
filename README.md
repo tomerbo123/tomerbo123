@@ -33,6 +33,7 @@ Computer Science student at **Bar-Ilan University** and a software developer foc
 ### Currently Working On
 * Expanding **LinkNest** with minimized in-call navigation, live group state sync, and desktop screen sharing.
 * Deepening knowledge in operating systems, computer architecture, and algorithms.
+* Making a "find an empty room" project website for the university (using web scraping of the universities course catalog website).
 * Succeeding in the university
 
 ---
